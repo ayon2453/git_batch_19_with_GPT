@@ -1,7 +1,4 @@
 main(){
-  print("Ayon");
-  print("Tulli");
-  print("Ayon Love Tulli");
-  print("commiting from IDE");
-  print("Hello");
+   /// okk main brance editing done...
+  print("Done");
 }
